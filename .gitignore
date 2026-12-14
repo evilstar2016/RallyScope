@@ -1,0 +1,28 @@
+# Local video library, exports, private validation and screenshots
+/projects/
+/output/
+/qa/
+/验收记录.md
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.csv
+*.log
+
+# Generated at setup
+/.venv/
+/detect
+/*.onnx
+/*.part
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
